@@ -20,4 +20,4 @@ Android uygulamasından yerel ağ (Wi-Fi) veya USB üzerinden gelen mikrofon ses
 
 > **Not:** Kurulum dosyası ticari bir sertifikayla imzalanmamışsa Windows SmartScreen uyarısı gösterebilir; tüm proje ve kurulum betikleri açık kaynaklı olarak bu repoda incelenebilir.
 
-![CcnTecMic&Cam Windows Arayüzü](assets/windows-ui.png)
+![CcnTecMic&Cam Windows Arayüzü](CcnMicApp/Assets/windows-ui.png)
