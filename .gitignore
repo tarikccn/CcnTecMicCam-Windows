@@ -1,0 +1,27 @@
+# Build & visual studio outputs
+[Bb]in/
+[Oo]bj/
+[Pp]ublish/
+[Oo]utput/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.userprefs
+*.csproj.user
+*.pdb
+.vs/
+.vscode/
+.idea/
+
+# Installer & compiled binaries (yayınları GitHub Releases üzerinden dağıt)
+*.exe
+*.msi
+*.zip
+*.7z
+
+# OS & temp files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
